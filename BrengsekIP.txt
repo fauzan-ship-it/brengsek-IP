@@ -2,6 +2,7 @@
 # Date: 10 Dis 2026 
 # SENARAI IP YANG MEMPUNYAI REPUTASI KEBARANGKALIAN TERLIBAT DIDALAM SERANGAN 
 # =====≠====================================================================≠===============
+69.64.85.158
 14.246.180.203
 60.53.32.139
 180.75.255.178
