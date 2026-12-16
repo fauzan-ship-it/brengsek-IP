@@ -1,6 +1,6 @@
 # ===============================================================================#
 # Date: 16 Dis 2026                                                              #
-# SENARAI IP YANG MEMPUNYAI REPUTASI KEBARANGKALIAN TERLIBAT DIDALAM SERANGAN    # #=====≠==========================================================================#
+# SENARAI IP YANG MEMPUNYAI REPUTASI KEBARANGKALIAN TERLIBAT DIDALAM SERANGAN    # #================================================================================#
 105.225.107.162
 20.64.175.35
 103.99.197.240
