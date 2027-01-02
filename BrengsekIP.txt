@@ -2,7 +2,6 @@
 # Date: 31 Dis 2026 22:45                                                        #
 # SENARAI IP YANG MEMPUNYAI REPUTASI KEBARANGKALIAN TERLIBAT DIDALAM 
 # =================================================================================#
-
 103.188.244.166
 94.26.106.151
 220.115.39.63
